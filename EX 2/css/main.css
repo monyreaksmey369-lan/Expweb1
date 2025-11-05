@@ -1,0 +1,108 @@
+body {
+    font-family: Roboto, Arial, sans-serif;
+}
+nav {
+ 
+    /*  TODO */
+    display: flex;
+    flex-direction: row ;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(27, 31, 35, 0.04) 0px 1px 0px, rgba(255, 255, 255, 0.25) 0px 1px 0px inset;
+    padding: 10px;
+}
+.nav-left {
+    /*  TODO */
+    display: flex;
+    gap: 0.7em;
+    cursor: pointer;
+}
+.nav-right {
+    /*  TODO */
+    display: flex;
+    gap: 5em;
+    cursor: pointer;
+}
+.nav-center {
+    /*  TODO */
+    display: flex;
+    gap: 0.5em;
+    width: 900px;
+}
+.material-icons{
+    cursor: pointer;
+}
+.nav-center input {
+    width: 90%;
+    padding: 9px;
+}
+.nav-center i {
+    background: #f5ecec;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 50%;
+}
+header {
+    width: 93%;
+    margin: auto;
+    margin-top: 16px;
+    padding: 10px;
+}
+header span {
+    padding: 10px;
+    background: #e2e0e0;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 10px;
+}
+.active {
+    background: #000;
+    color: #fff;
+}
+.video-container { 
+    /*  TODO */
+    margin-left: 90px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(500px,1fr));
+    gap: 0.5em;
+    margin-top: 1.5em;
+    padding: 10px;
+    background-color: #ddd;
+}
+.video:hover{
+    transform: scale(1.02);
+}
+.video {
+   /*  TODO */
+   cursor: pointer;
+   overflow: hidden;
+   transition: 0.2 ease-in-out;
+}
+.video-thumbnail img {
+   /*  TODO */
+   width: 600px;
+   height: auto;
+
+}
+.video-text {
+  /*  TODO */
+  padding: 10px;
+ 
+}
+
+
+.text {
+    line-height: 1.5;
+}
+.text p {
+    margin: 0;
+    margin-top: 10px;
+}
+.text p,
+.text span {
+    color: rgb(105, 102, 102);
+}
+.text strong {
+    font-weight: 500;
+}

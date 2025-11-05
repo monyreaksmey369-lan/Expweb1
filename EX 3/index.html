@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        font-family: "Sono", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        background-color: #f7f7f7;
+      }
+      .pricing-container {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+        background: #f5f1f1;
+      }
+      .pricing-plan {
+        background-color: white;
+        padding: 0 0 10px;
+        border-radius: 10px;
+        box-shadow: 0 20px 25px rgba(3, 0, 0, 0.356);
+        max-width: 400px;
+        transition: 0.3 ease all;
+      }
+      .pricing-plan:hover{
+        transform: scale(1.02);
+      }
+      .plan-title {
+        display: flex;
+        font-size: 1.2rem;
+        font-weight: 600;
+        height: 40px;
+        margin-bottom: 10px;
+        color: white;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 0;
+        border-bottom-left-radius: 0;
+        justify-content: center;
+        align-items: center;
+      }
+      .header1{
+        background: linear-gradient(90deg,#a619f8,#00f2fe);
+      }
+      .header2 {
+        background: linear-gradient(90deg, #00b3bd, #5603bd);
+      }
+      .header3 {
+        background: linear-gradient(90deg, #5603bd, #ff0097);
+      }
+      .plan-price {
+        justify-content: center;
+        text-align: center;
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin: 10px 25px 0 10px ;
+      }
+      .main1{
+        color: rgb(75, 188, 223);
+      }
+      .main2{
+        color: #5603bd;
+      }
+      .main3{
+        color: #5b1683;
+      }
+      .plan-price span{
+        font-size: 1rem;
+        font-size: 400;
+        color: #ddd;
+
+      }
+      .plan-features {
+        list-style: none;
+        padding: 0;
+        margin: 0 20px 20px;
+        color: #333;
+      }
+      .plan-features li {
+        font-size: 0.4rem;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+        transition: all 0.3s ease;
+      }
+      .plan-features li:hover {
+        background-color: #f0f0f0;
+      }
+      .plan-button {
+        display: block;
+        margin-left: 35px;
+        margin-right: 15px;
+        padding: 5px 30px;
+        color: white;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 0.5rem;
+        transition: all 0.3s ease;
+      }
+      .plan-button:hover {
+        opacity: 0.8;
+      }
+      @media (max-width: 1250px) {
+        .pricing-container {
+          flex-direction: column;
+          align-items: center;
+        }
+        .pricing-plan {
+          max-width: 90%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pricing-container">
+      <div class="pricing-plan">
+        <div class="plan-title header1">Basics</div>
+        <div class="plan-price main1">$09.99<span>/month</span></div>
+        <ul class="plan-features">
+          <li></li>
+          <li>✅ 10GB Storage</li>
+          <li>✅ 1 User</li>
+          <li>🚫 Support</li>
+          <li>🚫 Push Notifications</li>
+        </ul>
+        <button class="plan-button header1">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title header2">Standard</div>
+        <div class="plan-price main2">$19.99<span>/month</span></div>
+        <ul class="plan-features">
+          <li></li>
+          <li>✅ 50GB Storage</li>
+          <li>✅ 5 Users</li>
+          <li>✅ Phone &amp; Email Support</li>
+          <li>✅ Push Notifications</li>
+        </ul>
+        <button class="plan-button header2">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title header3">Premium</div>
+        <div class="plan-price main3">$49.99<span>/month</span></div>
+        <ul class="plan-features">
+          <li></li>
+          <li>✅ 100GB Storage</li>
+          <li>✅ 10 Users</li>
+          <li>✅ 24/7 Support</li>
+          <li>✅ Push Notifications</li>
+        </ul>
+        <button class="plan-button header3">Sign Up</button>
+      </div>
+    </div>
+  </body>
+</html>
